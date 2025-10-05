@@ -28,7 +28,6 @@ function App() {
                 x: index * 30, // ← 右方向
                 y: index * 25, // ← 下方向
                 scale: 1 - index * 0.05,
-                opacity: 1 - index * 0.1,
               }}
               transition={{ duration: 0.4 }}
             >
